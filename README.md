@@ -1,8 +1,22 @@
-# React + Vite
+# 🍎 Apple Frontend Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Apple-inspired frontend built for **practice purposes**. This project recreates the clean and modern Apple website interface to strengthen frontend development skills and responsive web design.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🍎 Apple-inspired Landing Page
+- 📱 Product Showcase
+- 🖼️ Modern UI & Smooth Layout
+- ⚡ Fast and Clean User Experience
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## 📄 Disclaimer
+
+This project was created **for educational and practice purposes only** and is **not affiliated with or endorsed by Apple Inc.**
